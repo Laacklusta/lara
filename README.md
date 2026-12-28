@@ -4,7 +4,7 @@
   <br>
   <h1>LARA</h1>
 
-  <p>A customization toolbox that utilizes DarkSword. iOS 17.0 - iOS 18.7.1 & iOS 26.0.x, excluding M5 and A19.</p>
+  <p>A customization toolbox that utilizes Terminus. iOS 27.0 - iOS 27.2.1.</p>
   <p>iOS 16.7.2 has been tested on A12 (iPhone XS Max). Other iOS 16.x versions may also work, but have not been tested yet.</p>
   <p>star this repo please :P</p>
 </div>
