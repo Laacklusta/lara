@@ -4,6 +4,10 @@ on:
   pull_request:
   workflow_dispatch:
 
+concurrency:
+  group: lara-test-build-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 permissions:
   contents: read
 
@@ -19,6 +23,14 @@ jobs:
         uses: maxim-lobanov/setup-xcode@v1
         with:
           xcode-version: latest-stable
+
+      - name: Cache Xcode DerivedData
+        uses: actions/cache@v4
+        with:
+          path: ~/Library/Developer/Xcode/DerivedData
+          key: xcode-27-${{ runner.os }}-${{ hashFiles('lara.xcodeproj/project.pbxproj', 'lara/**/*.swift', 'lara/**/*.m', 'lara/**/*.h') }}
+          restore-keys: |
+            xcode-27-${{ runner.os }}-
 
       - name: Install ldid
         run: brew install ldid
