@@ -1,5 +1,5 @@
-#ifndef utils_h
-#define utils_h
+#ifndef LIBGRABKERNEL2_UTILS_H
+#define LIBGRABKERNEL2_UTILS_H
 
 #include <Foundation/Foundation.h>
 #include <stdio.h>
@@ -27,5 +27,5 @@ NSString *getBuild(void);
 NSString *getModelIdentifier(void);
 NSString *getBoardconfig(void);
 
-#endif /* utils_h */
+#endif /* LIBGRABKERNEL2_UTILS_H */
 
