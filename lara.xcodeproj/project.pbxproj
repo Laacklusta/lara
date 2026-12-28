@@ -91,6 +91,8 @@
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
+				terminus/third_party/libgrabkernel2/LICENSE,
+				terminus/third_party/partial/LICENSE,
 			);
 			target = CC1C8B382F71DF9C00206982 /* lara */;
 		};
