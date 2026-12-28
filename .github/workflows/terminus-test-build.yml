@@ -1,9 +1,6 @@
 name: Lara IPA test build (Terminus integration)
 
 on:
-  push:
-    branches:
-      - terminus-integration
   pull_request:
   workflow_dispatch:
 
