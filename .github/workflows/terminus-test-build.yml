@@ -13,7 +13,9 @@ permissions:
 
 jobs:
   build:
-    runs-on: xcode-27
+    # Use the same known-good macOS 26 runner pool as the repository's main build.
+    # The previous xcode-27 label was leaving this PR workflow queued for a long time.
+    runs-on: blacksmith-6vcpu-macos-26
 
     steps:
       - name: Checkout
